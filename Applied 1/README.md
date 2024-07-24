@@ -50,3 +50,15 @@ What have I learnt:
 I learn how to use GIT
 I learn what is software quality, software testing
 
+What is quality, use exp to explain:
+
+What is competitng quality attrubutes? How to prioritse between them
+
+reliability or performance
+
+3. can you think of any exp where a product has overcorrected on quality
+
+4. Think of a software you use regularly. what annoys you about it?
+user interface
+
+5. What are some processes you could use to help imporove the quality of some software you are building.
