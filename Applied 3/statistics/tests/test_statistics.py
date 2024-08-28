@@ -19,7 +19,7 @@ class TestStatistics(unittest.TestCase):
     def test_minimum(self):
         data = [-100, 2, 3, 4, 5]
         minimum_value = minimum(data)
-        self.assertEqual(1, minimum_value)
+        self.assertEqual(-100, minimum_value)
 
     def test_maximum(self):
         data = [1, 2, 3, 4, 5]
