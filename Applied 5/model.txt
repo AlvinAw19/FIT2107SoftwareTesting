@@ -1,0 +1,6 @@
+Type of item: Book, Carpentry, Gardening
+Age: Minor, Adult, Elderly
+Length of loan: Short, Medium, Long
+Outstanding fees: Yes, No
+Gardening tool training: Yes, No
+Carpentry tool training: Yes, No
