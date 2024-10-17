@@ -50,3 +50,11 @@ cons:
 - Can lead to overconfidence
 - Risk focusing too much on getting to 100%
 - Doesn’t work if there aren’t any branches
+
+
+
+Applied
+statement coverage, basically all the lines even if else no run, the return False also need to consider
+branch/decision = if, else, if else not written also need to be counted
+condition coverage = how many variable, and then basically every variable has a if and a else, so x2
+total coverage = statement + branch + condition / statement + branch + condition
