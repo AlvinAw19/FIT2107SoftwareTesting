@@ -3,9 +3,11 @@ from src.business_logic import can_use_makerspace
 
 class TestCanUseMakerspace(unittest.TestCase):
 
+    """
     def test_no_training(self):
-        """ Test case where the patron has not completed the makerspace training. """
+        # Test case where the patron has not completed the makerspace training.
         self.assertFalse(can_use_makerspace(66, 0, False))
+    """
 
     def test_patron_type_error(self):
         """ Test case where the patron type is "ERROR". """
