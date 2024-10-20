@@ -11,10 +11,10 @@ class TestDataMgmtClass(unittest.TestCase):
 
     def setUp(self):
         """
-        Set up the test environment.
+        Prepare the test environment.
 
-        This method is called before each test. It initializes an instance of the DataManager class
-        and sets up some test data.
+        This method runs before each test. It initializes an instance of the DataManager class
+        and sets up some sample data.
         """
         self.data_manager = DataManager()
         self.patron_name = "Alvin Aw"
@@ -30,7 +30,7 @@ class TestDataMgmtClass(unittest.TestCase):
         """
         Test the register_patron method.
 
-        This test verifies that a new patron is correctly registered and added to the patron data.
+        This test ensures that a new patron is correctly registered and added to the patron data.
         """
         self.data_manager.register_patron(self.patron_name, self.patron_age)
         
@@ -44,7 +44,7 @@ class TestDataMgmtClass(unittest.TestCase):
         """
         Test the load_patrons method.
 
-        This test verifies that the patron data is correctly loaded.
+        This test ensures that the patron data is correctly loaded.
         """
         self.assertEqual(len(self.data_manager._patron_data), 100)
 
@@ -52,7 +52,7 @@ class TestDataMgmtClass(unittest.TestCase):
         """
         Test the load_catalogue method.
 
-        This test verifies that the catalogue data is correctly loaded.
+        This test ensures that the catalogue data is correctly loaded.
         """
         self.assertEqual(len(self.data_manager._catalogue_data), 7)
 
@@ -60,7 +60,7 @@ class TestDataMgmtClass(unittest.TestCase):
         """
         Test the save_patrons method.
 
-        This test verifies that the patron data is correctly saved to a file.
+        This test ensures that the patron data is correctly saved to a file.
         """
         config.PATRON_DATA = "test_save_patron_data.json"
 
@@ -80,7 +80,7 @@ class TestDataMgmtClass(unittest.TestCase):
         """
         Test the save_catalogue method.
 
-        This test verifies that the catalogue data is correctly saved to a file.
+        This test ensures that the catalogue data is correctly saved to a file.
         """
         config.CATALOGUE_DATA = "test_save_catalogue_data.json"
 
@@ -94,7 +94,7 @@ class TestDataMgmtClass(unittest.TestCase):
             "on_loan": self.on_loan,
         })
 
-        self.data_manager._catalogue_data = [borrowable_item]
+        self.data_manager._catalogue_data = [borrowable]
 
         self.data_manager.save_catalogue()
 
@@ -115,7 +115,7 @@ class TestDataMgmtClass(unittest.TestCase):
         """
         Test the load_patrons method with an invalid file path.
 
-        This test verifies that the load_patrons method correctly handles errors when the file path is invalid.
+        This test ensures that the load_patrons method correctly handles errors when the file path is invalid.
         """
         config.PATRON_DATA = "invalid_path.json"
 
@@ -134,7 +134,7 @@ class TestDataMgmtClass(unittest.TestCase):
         """
         Test the load_catalogue method with an invalid file path.
 
-        This test verifies that the load_catalogue method correctly handles errors when the file path is invalid.
+        This test ensures that the load_catalogue method correctly handles errors when the file path is invalid.
         """
         config.CATALOGUE_DATA = "invalid_catalogue_path.json"
 
