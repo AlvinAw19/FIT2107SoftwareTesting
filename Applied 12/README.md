@@ -1,1 +1,5 @@
 This folder contains files related to work in Applied 12.
+
+I did the end semester survey, and noticed that I have learned a lot along the journey, to be more specific to this assignment, I learned about various quality attributes for video games, such as performance, usability, availability, and reliability. I realized how these factors are crucial for creating an engaging player experience and how they can affect the success of a game. Additionally, I engaged with testing methodologies like boundary value analysis and pairwise testing, which furthered my understanding of how to assess software quality systematically. This week allowed me to apply theoretical concepts to practical scenarios, reinforcing my learning about testing practices and the critical aspects of software evaluation.
+
+I attended the consultation session for Assignment 2, which provided valuable insights and clarifications on the assignment requirements.
