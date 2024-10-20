@@ -2,45 +2,44 @@ import unittest
 from src.business_logic import can_borrow_carpentry_tool
 
 """
+Let A = (fees_owed > 0)
+Let B = (patron_age <= 18)
+Let C = (patron_age >= 90)
+
 Possible tests (all combinations):
-1: A=False, B=False, C=False, Outcome=True
-2: A=False, B=False, C=True, Outcome=False
-3: A=False, B=True, C=False, Outcome=False
-4: A=False, B=True, C=True, Outcome=False
-5: A=True, B=False, C=False, Outcome=False
-6: A=True, B=False, C=True, Outcome=False
-7: A=True, B=True, C=False, Outcome=False
-8: A=True, B=True, C=True, Outcome=False
+1: A = F, B = F, C = F, Outcome: T (Patron can borrow the tool)
+2: A = F, B = F, C = T, Outcome: F (fees_owed == 0, patron_age >= 90)
+3: A = F, B = T, C = F, Outcome: F (fees_owed == 0, patron_age <= 18)
+4: A = T, B = F, C = F, Outcome: F (fees_owed > 0, patron_age > 18 and < 90)
+5: A = T, B = T, C = F, Outcome: F (fees_owed > 0, patron_age <= 18)
 
-Optimal test set using MC/DC:
-- Test 1: A=False, B=False, C=False (fees_owed == 0, patron_age > 18 and < 90), Outcome=True
-- Test 5: A=True, B=False, C=False (fees_owed > 0, patron_age > 18 and < 90), Outcome=False
-- Test 3: A=False, B=True, C=False (fees_owed == 0, patron_age <= 18), Outcome=False
-- Test 2: A=False, B=False, C=True (fees_owed == 0, patron_age >= 90), Outcome=False
+Possible optimal test set using MC/DC:
+-1, 2, 3, 4
 
-We have chosen this optimal test set.
+We have chosen this optimal test set, {1, 2, 3, 4}.
+
 """
 
 class TestCanBorrowCarpentryTool(unittest.TestCase):
-    # Test 1: A=False, B=False, C=False (fees_owed == 0, patron_age > 18 and < 90)
-    # Outcome=True
-    def test_all_conditions_false(self):
-        self.assertTrue(can_borrow_carpentry_tool(66, 14, 0, True))  # Test case 1
+    # Test 1: A = F, B = F, C = F, Outcome: T 
+    # All conditions are false, i.e, Patron can borrow the tool)
+    def test_f_f_f(self):
+        self.assertTrue(can_borrow_carpentry_tool(66, 14, 0, True)) 
     
-    # Test 5: A=True, B=False, C=False (fees_owed > 0, patron_age > 18 and < 90)
-    # Outcome=False
-    def test_fees_owed_greater_0(self):
-        self.assertFalse(can_borrow_carpentry_tool(66, 14, 100, True))  # Test case 5
+    # Test 2: A = F, B = F, C = T, Outcome: F 
+    # (fees_owed == 0, patron_age >= 90), i.e, Patron age is greater than or equal to 90
+    def test_f_f_t(self):
+        self.assertFalse(can_borrow_carpentry_tool(96, 14, 0, True))  
     
-    # Test 3: A=False, B=True, C=False (fees_owed == 0, patron_age <= 18)
-    # Outcome=False
-    def test_patron_age_lesser_equal_18(self):
-        self.assertFalse(can_borrow_carpentry_tool(6, 14, 0, True))  # Test case 3
+    # Test 3: A = F, B = T, C = F, Outcome: F 
+    # (fees_owed == 0, patron_age <= 18), i.e, Patron age is lesser than or equal to 18
+    def test_f_t_f(self):
+        self.assertFalse(can_borrow_carpentry_tool(6, 14, 0, True))  
     
-    # Test 2: A=False, B=False, C=True (fees_owed == 0, patron_age >= 90)
-    # Outcome=False
-    def test_patron_age_greater_equal_90(self):
-        self.assertFalse(can_borrow_carpentry_tool(96, 14, 0, True))  # Test case 2
+    # Test 4: A = T, B = F, C = F, Outcome: F 
+    # (fees_owed > 0, patron_age > 18 and < 90), i.e, Patron owes fees and age is between 18 and 90
+    def test_t_f_f(self):
+        self.assertFalse(can_borrow_carpentry_tool(66, 14, 100, True)) 
 
 if __name__ == '__main__':
     unittest.main()
