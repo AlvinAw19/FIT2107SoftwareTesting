@@ -1,12 +1,9 @@
-import unittest
-from src.business_logic import can_borrow_carpentry_tool
-
 """
 Let A = (fees_owed > 0)
 Let B = (patron_age <= 18)
 Let C = (patron_age >= 90)
 
-Possible tests (all combinations):
+Possible tests:
 1: A = F, B = F, C = F, Outcome: T (Patron can borrow the tool)
 2: A = F, B = F, C = T, Outcome: F (fees_owed == 0, patron_age >= 90)
 3: A = F, B = T, C = F, Outcome: F (fees_owed == 0, patron_age <= 18)
@@ -18,7 +15,13 @@ Possible optimal test set using MC/DC:
 
 We have chosen this optimal test set, {1, 2, 3, 4}.
 
+Author: Aw Shen Yang
+Student ID: 33520089
 """
+
+import unittest
+from src.business_logic import can_borrow_carpentry_tool
+
 
 class TestCanBorrowCarpentryTool(unittest.TestCase):
     # Test 1: A = F, B = F, C = F, Outcome: T 
