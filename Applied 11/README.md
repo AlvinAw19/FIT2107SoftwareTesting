@@ -1,1 +1,5 @@
-This folder contains files related to work in Applied 11.
+I learned about the importance of mindset in code reviews. The week emphasized how the same code could be interpreted differently depending on whether the reviewer adopts a critical or supportive approach. I found it intriguing how this dynamic impacts team morale and overall productivity. This week also highlighted the need for clear, actionable feedback in reviews, focusing on both identifying issues and offering constructive guidance. I gained insight into the balance required in developing a review process that is both detailed and usable, enabling effective feedback without overwhelming the reviewers.
+
+I attended the consultation session for Assignment 2, which provided valuable insights and clarifications on the assignment requirements.
+
+and also there are guest speaker giving out speech this week, gain a lot of valuble insights
