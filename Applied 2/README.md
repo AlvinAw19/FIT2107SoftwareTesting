@@ -45,7 +45,7 @@ Poorly Written unclear about the notification method and its importance.
 S6: As a store owner, I want to know the total sales for a day.
 Poorly Written as lacks the reason why this information is important.
 
-
+We chose the software, Moodle 
 Moodle Monash
 1. usability - friendly to use
 2. reliability - wont crash easily
@@ -57,6 +57,35 @@ Moodle Monash
 8. portability - backwards compatible
 
 education software enable student to access in anywhere anytime, user friendly. I like it when it is semester break. I dislike it during assignment submission. 
+
+
+### 1. Usability
+Moodle is designed to be user-friendly, offering students easy access to course materials, grades, announcements, and other educational resources. The platform has an intuitive layout, with clear navigation and logically organized tabs and sections, allowing students to quickly locate what they need without excessive searching. The user interface is designed with simplicity in mind, making it accessible for students and staff of all technical backgrounds.
+
+### 2. Reliability
+Moodle is known for its strong reliability, as it is carefully managed to prevent crashes and disruptions, particularly during high-traffic times like exams or assignment submissions. This consistency ensures that students and faculty can depend on it for uninterrupted access to resources, which is crucial for maintaining a steady workflow throughout the semester. Moodle's reliability also contributes to reducing student stress and maintaining an organized learning environment.
+
+### 3. Availability
+The availability of Moodle is high, with minimal downtime and brief system maintenance windows that are usually scheduled during off-peak hours. This minimizes inconvenience to students and ensures that they can access their materials when needed. Even during periods of high activity, the platform's downtime is brief, meaning students and faculty face little disruption. This is especially valuable for students who may be studying in different time zones and need constant access.
+
+### 4. Interoperability
+Moodle’s interoperability allows it to work smoothly across different devices and platforms, including mobile phones, tablets, and laptops. This flexibility enables students to switch seamlessly between devices, whether they’re on campus, commuting, or at home. This functionality ensures that students are not restricted to using Moodle on specific devices, enhancing the convenience and accessibility of learning materials.
+
+### 5. Performance
+Moodle typically performs well, with quick loading times and smooth transitions between different sections of the platform. Its responsiveness contributes to a positive user experience, as students and staff can easily and quickly access the information or tools they need. Moodle’s performance is consistent, even when accommodating a high number of concurrent users, which speaks to its robust infrastructure.
+
+### 6. Scalability
+The platform is scalable, designed to handle an increasing number of users and resources without impacting performance. Monash Moodle's infrastructure can support a large user base, allowing for smooth operation even as more students, resources, and functionalities are added. This scalability ensures that Moodle can grow with the university's needs without compromising on speed or usability.
+
+### 7. Security
+Security is a top priority for Moodle, with robust encryption and access control to protect sensitive information such as student grades, personal data, and assignment submissions. Regular updates and security protocols ensure that the platform remains resilient against potential cyber threats, providing students and faculty with a secure environment for their academic activities. Moodle’s security measures help protect academic integrity and safeguard users’ privacy.
+
+### 8. Portability
+Moodle's backward compatibility ensures that updates and new features integrate smoothly with previous versions, allowing users to continue using familiar tools and layouts without the need for extensive re-training. This portability also allows older devices and software versions to access the platform without issue, making it accessible to a wider range of users regardless of their device’s age or operating system.
+
+### Personal Reflections on Moodle
+For me, Moodle’s accessibility is a major advantage. The fact that it’s user-friendly and available at all times makes it particularly useful, especially during semester breaks when I need to catch up on readings or review past lectures. However, during assignment deadlines, the experience can sometimes be stressful, as many students are online at once. Although Moodle generally performs well, the platform can occasionally become slower or feel more crowded, which adds to the pressure. Nonetheless, Moodle is an essential part of the university experience, allowing students to study anywhere and anytime, which is invaluable for both on-campus and remote learning.
+
 
 Notes for week 2:
 *Software Quality Attributes*
